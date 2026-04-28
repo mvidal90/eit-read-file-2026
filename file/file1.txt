@@ -1,0 +1,10 @@
+Node.js es un entorno de ejecución de JavaScript del lado del servidor.
+Permite ejecutar código JavaScript fuera del navegador web.
+Fue creado por Ryan Dahl en 2009.
+Utiliza el motor V8 de Google Chrome.
+Es ideal para aplicaciones web escalables y en tiempo real.
+Soporta módulos con CommonJS y ES6.
+Incluye un sistema de archivos integrado.
+Permite crear servidores HTTP y HTTPS fácilmente.
+Es asíncrono y orientado a eventos.
+Tiene una gran comunidad y ecosistema de paquetes en npm.

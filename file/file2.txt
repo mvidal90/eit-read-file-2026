@@ -1,0 +1,17 @@
+Datos de ejemplo para el archivo dos.
+Nombre: Juan Pérez
+Edad: 25 años
+Ciudad: Buenos Aires
+Profesión: Desarrollador de software
+Habilidades: JavaScript, Python, SQL
+Experiencia: 3 años en desarrollo web
+Proyectos: Aplicación de e-commerce, API REST
+Educación: Licenciatura en Informática
+Idiomas: Español (nativo), Inglés (avanzado)
+Intereses: Programación, lectura, deportes
+Contacto: juan.perez@email.com
+Teléfono: +54 11 1234 5678
+Dirección: Calle Ficticia 123, Buenos Aires
+Estado civil: Soltero
+Hobbies: Jugar videojuegos, cocinar
+Referencias: Disponibles a solicitud
